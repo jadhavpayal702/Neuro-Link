@@ -97,7 +97,11 @@ class _VoiceBanner extends StatelessWidget {
           const SizedBox(width: 12),
           Flexible(
             child: Text(
+<<<<<<< HEAD
+              'Say "PLAY ONE", "PLAY TWO", "PAUSE", or "NEXT"',
+=======
               'Say a course name, for example English Speaking or Coding Basics. Say continue for the next step.',
+>>>>>>> 413e725c7eb92dea5a0cd8f9fdcb5285b83eb983
               textAlign: TextAlign.center,
               style: TextStyle(
                 color: Colors.white.withValues(alpha: 0.98),

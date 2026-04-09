@@ -1,9 +1,16 @@
 import 'package:flutter/material.dart';
 
+<<<<<<< HEAD
+import 'eyeunlock_screen.dart';
+import 'vocal_screen.dart';
+
+/// Mode selection — NeuroLink home. Tapping Vocal Mode opens [VocalScreen].
+=======
 import '../deaf_mode/deaf_mode_home.dart';
 import '../services/navigation_service.dart';
 
 /// Mode selection — NeuroLink home. Tapping Vocal Mode opens [VocalHomeScreen] via named route.
+>>>>>>> 413e725c7eb92dea5a0cd8f9fdcb5285b83eb983
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
 
@@ -40,7 +47,15 @@ class HomeScreen extends StatelessWidget {
                   trailingColor: const Color(0xFF2563EB),
                   cardTint: const Color(0xFFF8FAFF),
                   onTap: () {
+<<<<<<< HEAD
+                    Navigator.of(context).push(
+                      MaterialPageRoute<void>(
+                        builder: (_) => const VocalScreen(),
+                      ),
+                    );
+=======
                     Navigator.of(context).pushNamed(VoiceNavigationService.vocalHome);
+>>>>>>> 413e725c7eb92dea5a0cd8f9fdcb5285b83eb983
                   },
                 ),
                 const SizedBox(height: 18),
@@ -54,7 +69,17 @@ class HomeScreen extends StatelessWidget {
                   trailingIcon: Icons.remove_red_eye_outlined,
                   trailingColor: const Color(0xFF16A34A),
                   cardTint: const Color(0xFFF0FDF4),
+<<<<<<< HEAD
+                  onTap: () {
+                    Navigator.of(context).push(
+                      MaterialPageRoute<void>(
+                        builder: (_) => const EyeUnlockScreen(),
+                      ),
+                    );
+                  },
+=======
                   onTap: () => _showPlaceholder(context, 'EyeUnlock Mode'),
+>>>>>>> 413e725c7eb92dea5a0cd8f9fdcb5285b83eb983
                 ),
                 const SizedBox(height: 18),
                 _ModeCard(
@@ -66,6 +91,9 @@ class HomeScreen extends StatelessWidget {
                   trailingIcon: Icons.back_hand_outlined,
                   trailingColor: const Color(0xFFEA580C),
                   cardTint: const Color(0xFFFFF7ED),
+<<<<<<< HEAD
+                  onTap: () => _showPlaceholder(context, 'Deaf Mode'),
+=======
                   onTap: () {
                     Navigator.of(context).push(
                       MaterialPageRoute<void>(
@@ -73,6 +101,7 @@ class HomeScreen extends StatelessWidget {
                       ),
                     );
                   },
+>>>>>>> 413e725c7eb92dea5a0cd8f9fdcb5285b83eb983
                 ),
               ],
             ),

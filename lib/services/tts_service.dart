@@ -1,7 +1,10 @@
 import 'package:flutter_tts/flutter_tts.dart';
 
+<<<<<<< HEAD
+=======
 import 'voice_log.dart';
 
+>>>>>>> 413e725c7eb92dea5a0cd8f9fdcb5285b83eb983
 class TtsService {
   final FlutterTts _tts = FlutterTts();
   String _lastSpoken = '';
@@ -11,6 +14,11 @@ class TtsService {
   Future<void> initialize() async {
     await _tts.setLanguage('en-US');
     await _tts.setPitch(1.0);
+<<<<<<< HEAD
+    await _tts.setSpeechRate(0.42);
+    await _tts.setVolume(1.0);
+    await _tts.awaitSpeakCompletion(true);
+=======
     await _tts.setSpeechRate(0.45);
     await _tts.setVolume(1.0);
     await _tts.awaitSpeakCompletion(true);
@@ -20,16 +28,22 @@ class TtsService {
     _tts.setErrorHandler((msg) {
       VoiceLog.error('TTS error', error: msg);
     });
+>>>>>>> 413e725c7eb92dea5a0cd8f9fdcb5285b83eb983
   }
 
   Future<void> speak(String text, {bool interrupt = true}) async {
     if (text.trim().isEmpty) return;
     _lastSpoken = text;
+<<<<<<< HEAD
+=======
     VoiceLog.tts('speak start', detail: text.length > 120 ? '${text.substring(0, 120)}...' : text);
+>>>>>>> 413e725c7eb92dea5a0cd8f9fdcb5285b83eb983
     if (interrupt) {
       await _tts.stop();
     }
     await _tts.speak(text);
+<<<<<<< HEAD
+=======
     VoiceLog.tts('speak end', detail: null);
   }
 
@@ -43,6 +57,7 @@ class TtsService {
         await Future<void>.delayed(Duration(milliseconds: pauseMs));
       }
     }
+>>>>>>> 413e725c7eb92dea5a0cd8f9fdcb5285b83eb983
   }
 
   Future<void> repeatLast() async {

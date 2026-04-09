@@ -1,11 +1,17 @@
 import 'dart:convert';
 
+<<<<<<< HEAD
+import 'package:geolocator/geolocator.dart';
+import 'package:http/http.dart' as http;
+
+=======
 import 'package:flutter/material.dart';
 import 'package:geolocator/geolocator.dart';
 import 'package:http/http.dart' as http;
 
 import 'voice_log.dart';
 
+>>>>>>> 413e725c7eb92dea5a0cd8f9fdcb5285b83eb983
 class NavigationService {
   Future<Position> getCurrentPosition() async {
     final serviceEnabled = await Geolocator.isLocationServiceEnabled();
@@ -77,6 +83,8 @@ class NavigationService {
     ];
   }
 }
+<<<<<<< HEAD
+=======
 
 /// Global voice-triggered navigation for Vocal Mode (named routes on [navigatorKey]).
 class VoiceNavigationService {
@@ -157,3 +165,4 @@ class VoiceNavigationService {
     nav.popUntil((route) => route.isFirst);
   }
 }
+>>>>>>> 413e725c7eb92dea5a0cd8f9fdcb5285b83eb983

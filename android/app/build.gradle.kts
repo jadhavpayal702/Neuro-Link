@@ -42,3 +42,16 @@ android {
 flutter {
     source = "../.."
 }
+<<<<<<< HEAD
+
+dependencies {
+    val cameraxVersion = "1.3.0-rc01"
+    implementation("androidx.camera:camera-core:$cameraxVersion")
+    implementation("androidx.camera:camera-camera2:$cameraxVersion")
+    implementation("androidx.camera:camera-lifecycle:$cameraxVersion")
+    implementation("androidx.camera:camera-view:$cameraxVersion")
+    implementation("com.google.mediapipe:tasks-vision:0.10.14")
+}
+
+=======
+>>>>>>> 413e725c7eb92dea5a0cd8f9fdcb5285b83eb983

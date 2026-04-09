@@ -2,7 +2,10 @@ import 'package:flutter/foundation.dart';
 
 import '../services/ai_service.dart';
 import '../services/tts_service.dart';
+<<<<<<< HEAD
+=======
 import '../services/voice_log.dart';
+>>>>>>> 413e725c7eb92dea5a0cd8f9fdcb5285b83eb983
 
 class NeurobotController extends ChangeNotifier {
   NeurobotController({
@@ -21,6 +24,17 @@ class NeurobotController extends ChangeNotifier {
 
   void clearChat() {
     _chatHistory.clear();
+<<<<<<< HEAD
+    notifyListeners();
+  }
+
+  Future<String> replyToUser(String userText, {bool speakResponse = false}) async {
+    _chatHistory.add('User: $userText');
+    final reply = await _aiService.sendMessageToAI(userText);
+    _chatHistory.add('NeuroBot: $reply');
+    _lastReply = reply;
+    notifyListeners();
+=======
     VoiceLog.ai('chat cleared', detail: null);
     notifyListeners();
   }
@@ -51,6 +65,7 @@ class NeurobotController extends ChangeNotifier {
     _lastReply = reply;
     notifyListeners();
 
+>>>>>>> 413e725c7eb92dea5a0cd8f9fdcb5285b83eb983
     if (speakResponse) {
       await _ttsService.speak(reply);
     }
