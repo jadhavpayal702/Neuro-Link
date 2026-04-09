@@ -2,8 +2,11 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
 import '../controllers/vocal_controller.dart';
+<<<<<<< HEAD
 import 'game_screen.dart';
 import 'navigation_screen.dart';
+=======
+>>>>>>> 413e725c7eb92dea5a0cd8f9fdcb5285b83eb983
 import '../vocal_navigation.dart';
 import '../widgets/feature_card.dart';
 import '../widgets/vocal_bottom_navigation.dart';
@@ -29,6 +32,7 @@ class _VocalHomeScreenState extends State<VocalHomeScreen> {
     super.initState();
     WidgetsBinding.instance.addPostFrameCallback((_) async {
       final controller = context.read<VocalController>();
+<<<<<<< HEAD
       controller.attachNavigator((section, payload) {
         if (!mounted) return;
         if (section == VocalSection.navigation) {
@@ -53,6 +57,8 @@ class _VocalHomeScreenState extends State<VocalHomeScreen> {
         };
         pushVocalSection(context, index);
       });
+=======
+>>>>>>> 413e725c7eb92dea5a0cd8f9fdcb5285b83eb983
       await controller.initializeVoiceMode();
       await controller.enterSection(VocalSection.home);
     });

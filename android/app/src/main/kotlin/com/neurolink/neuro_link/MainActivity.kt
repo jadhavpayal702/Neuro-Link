@@ -1,5 +1,6 @@
 package com.neurolink.neuro_link
 
+<<<<<<< HEAD
 import android.Manifest
 import android.content.pm.PackageManager
 import android.graphics.Bitmap
@@ -249,3 +250,8 @@ class MainActivity : FlutterActivity() {
         return blinkType
     }
 }
+=======
+import io.flutter.embedding.android.FlutterActivity
+
+class MainActivity : FlutterActivity()
+>>>>>>> 413e725c7eb92dea5a0cd8f9fdcb5285b83eb983

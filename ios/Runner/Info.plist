@@ -30,8 +30,11 @@
 	<string>NeuroLink needs your location to provide voice navigation guidance.</string>
 	<key>NSMicrophoneUsageDescription</key>
 	<string>NeuroLink uses the microphone for wake word detection and voice commands.</string>
+<<<<<<< HEAD
 	<key>NSCameraUsageDescription</key>
 	<string>NeuroLink uses the front camera for EyeUnlock interaction.</string>
+=======
+>>>>>>> 413e725c7eb92dea5a0cd8f9fdcb5285b83eb983
 	<key>NSSpeechRecognitionUsageDescription</key>
 	<string>NeuroLink converts your speech into commands for zero-vision interaction.</string>
 	<key>UIApplicationSceneManifest</key>

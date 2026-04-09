@@ -18,10 +18,16 @@ publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 # of the product and file versions while build-number is used as the build suffix.
 version: 1.0.0+1
 
+<<<<<<< HEAD
 # environment:
 #   sdk: ^3.11.4
 environment:
   sdk: ">=3.10.0 <4.0.0"
+=======
+environment:
+  sdk: ^3.11.4
+
+>>>>>>> 413e725c7eb92dea5a0cd8f9fdcb5285b83eb983
 # Dependencies specify other packages that your package needs in order to work.
 # To automatically upgrade your package dependencies to the latest versions
 # consider running `flutter pub upgrade --major-versions`. Alternatively,
@@ -41,7 +47,11 @@ dependencies:
   geolocator: ^14.0.2
   google_maps_flutter: ^2.17.0
   http: ^1.6.0
+<<<<<<< HEAD
   permission_handler: ^12.0.1
+=======
+  shared_preferences: ^2.5.3
+>>>>>>> 413e725c7eb92dea5a0cd8f9fdcb5285b83eb983
 
 dev_dependencies:
   flutter_test:
@@ -64,6 +74,11 @@ flutter:
   # included with your application, so that you can use the icons in
   # the material Icons class.
   uses-material-design: true
+<<<<<<< HEAD
+=======
+  assets:
+    - assets/deaf_mode/
+>>>>>>> 413e725c7eb92dea5a0cd8f9fdcb5285b83eb983
 
   # To add assets to your application, add an assets section, like this:
   # assets:
